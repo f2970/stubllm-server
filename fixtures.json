@@ -1,0 +1,26 @@
+{
+  "fixtures": [
+    {
+      "id": "json-schema",
+      "match": { "contains": "json schema" },
+      "response": { "content": "object schema: name is a required string" },
+      "chunks": ["object schema:", " name is a required string"]
+    },
+    {
+      "id": "hello",
+      "match": { "contains": "hello" },
+      "response": { "content": "Hello from the deterministic stub." },
+      "chunks": ["Hello", " from", " the deterministic stub."]
+    },
+    {
+      "id": "regex-json",
+      "match": { "regex": "schema|json" },
+      "response": { "content": "Matched by regex fixture." }
+    },
+    {
+      "id": "fallback",
+      "match": {},
+      "response": { "content": "No specific fixture matched; using fallback." }
+    }
+  ]
+}

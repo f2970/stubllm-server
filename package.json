@@ -1,0 +1,17 @@
+{
+  "name": "stubllm-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Deterministic HTTP stub server for local LLM prompt tests.",
+  "type": "module",
+  "author": "Katrin Bauer",
+  "license": "MIT",
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --test --experimental-strip-types tests/*.test.ts",
+    "check": "node --experimental-strip-types --check src/cli.ts && node --experimental-strip-types --check src/server.ts && node --experimental-strip-types --check src/fixtures.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
