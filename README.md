@@ -8,6 +8,7 @@ Canned LLM responses for local prompt tests. The server is deterministic: no mod
 - Matches the last user message, or the `prompt` field for `/v1/completions`.
 - First matching fixture wins; an empty `match` object is the fallback.
 - `stream: true` returns newline-delimited JSON chunks.
+- `GET /health` returns ok plus the fixture count.
 - Response ids are fixed as `stub-<fixture-id>` and `created` is `0`.
 
 ## Run
