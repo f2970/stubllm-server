@@ -19,6 +19,10 @@ test("selects first matching fixture", () => {
   assert.equal(selectFixture(fixtureFile, "anything")?.id, "fallback");
 });
 
+test("regex match is case insensitive", () => {
+  assert.equal(selectFixture(fixtureFile, "JSON SCHEMA")?.id, "json");
+});
+
 test("rejects malformed fixtures", () => {
   assert.throws(() => parseFixtures({ fixtures: [{ id: "x", match: {}, response: {} }] }), /content/);
 });
